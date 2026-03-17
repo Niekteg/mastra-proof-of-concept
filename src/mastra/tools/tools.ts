@@ -9,9 +9,9 @@ export const getCurrentTimeTool = createTool({
     timezone: z
       .string()
       .optional()
-      .default("UTC")
+      .default("Europe/Amsterdam")
       .describe(
-        "IANA timezone name (e.g. UTC, Europe/Amsterdam, America/New_York). Defaults to UTC."
+        "IANA timezone name (e.g. UTC, Europe/Amsterdam, America/New_York). Defaults to Europe/Amsterdam."
       ),
   }),
   outputSchema: z.object({
